@@ -23,7 +23,7 @@
     "@nestjs/common": "^6.7.2",
     "@nestjs/core": "^6.7.2",
     "@nestjs/platform-express": "^6.7.2",
-    "axios": "^0.21.1",
+    "axios": "^0.36.0",
     "node-html-parser": "^1.1.16",
     "reflect-metadata": "^0.1.13",
     "rimraf": "^3.0.0",
